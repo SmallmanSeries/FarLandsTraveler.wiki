@@ -2,7 +2,7 @@
 ## 数据驱动
 [**边境之地（far_lands）**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/datadriven.far-lands-definition)
 
-[**密度函数（density_function）**](https://zh.minecraft.wiki/w/%E5%AF%86%E5%BA%A6%E5%87%BD%E6%95%B0)
+[**密度函数（density_function）**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/datadriven.density-function-definition)
 * [虚拟密度函数（virtual_density_function）](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/datadriven.density-function-virtual)
 * [自定义混合噪声（old_blended_noise_customizable）](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/datadriven.density-function-blended-noise-customizable)
 * [框选（box_select）](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/datadriven.density-function-box-select)
