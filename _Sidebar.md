@@ -9,6 +9,7 @@
 * [**「距离现象」**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/「距离现象」配置文件) | **_Distance Phenomenon_**
 
 ### 数据驱动 | Data Driven
+* [**标签**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/标签) | **Tags**
 * [**「边境之地」**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/「边境之地」定义文件) | **_Far Lands_**
 * [**密度函数**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/密度函数) | **Density Function**
 * [**生物群系源**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/生物群系源) | **Biome Source**
