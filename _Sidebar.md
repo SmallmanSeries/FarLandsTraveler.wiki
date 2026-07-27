@@ -14,3 +14,5 @@
 * [**密度函数**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/密度函数) | **Density Function**
 * [**生物群系源**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/生物群系源) | **Biome Source**
 * [**结构与结构集**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/结构与结构集) | **Structures and Structure Sets**
+* [**地物**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/地物) | **Features**
+* [**材料规则（表面规则）**](https://github.com/SmallmanSeries/FarLandsTraveler/wiki/材料规则) | **Material Rules (Surface Rules)**
